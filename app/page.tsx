@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { PHONE_DISPLAY, TEL } from "@/lib/contact";
@@ -18,7 +19,7 @@ export default function Home() {
       <div className="grid flex-1 md:grid-cols-[1fr_1fr] md:transition-[grid-template-columns] md:duration-700 md:ease-[cubic-bezier(0.16,1,0.3,1)] md:has-[.left:hover]:grid-cols-[1.35fr_1fr] md:has-[.right:hover]:grid-cols-[1fr_1.35fr]">
         <Link href="/maths-physique" className={`left bg-abyss text-bone ${HALF}`}>
           <div aria-hidden className="relative mx-auto mb-6 aspect-square w-[min(60vw,300px)] md:mb-10 md:w-[min(30vw,420px)]">
-            <Image src="/obj/m-compass.jpg" alt="" fill sizes="(min-width: 768px) 30vw, 60vw" loading="eager" className={OBJ} />
+            <Image src={asset("/obj/m-compass.jpg")} alt="" fill sizes="(min-width: 768px) 30vw, 60vw" loading="eager" className={OBJ} />
           </div>
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-signal">Soutien scolaire</p>
           <h2 className={`${DISPLAY} mt-3 text-5xl leading-[0.86] tracking-[-0.03em] md:text-7xl`}>Maths et<br />physique</h2>
@@ -30,7 +31,7 @@ export default function Home() {
 
         <Link href="/ia" className={`right bg-carbon text-bone ${HALF}`}>
           <div aria-hidden className="relative mx-auto mb-6 aspect-square w-[min(60vw,300px)] md:mb-10 md:w-[min(30vw,420px)]">
-            <Image src="/obj/ia-laptop.jpg" alt="" fill sizes="(min-width: 768px) 30vw, 60vw" loading="eager" className={OBJ} />
+            <Image src={asset("/obj/ia-laptop.jpg")} alt="" fill sizes="(min-width: 768px) 30vw, 60vw" loading="eager" className={OBJ} />
           </div>
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-ember">Cours d&apos;intelligence artificielle</p>
           <h2 className={`${DISPLAY} mt-3 text-5xl leading-[0.86] tracking-[-0.03em] md:text-7xl`}>L&apos;IA, à<br />votre niveau</h2>

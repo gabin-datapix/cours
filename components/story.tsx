@@ -3,6 +3,7 @@
 import Image, { type StaticImageData } from "next/image";
 import { useRef, type ReactNode } from "react";
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
+import { asset } from "@/lib/asset";
 
 const MOTION = "(prefers-reduced-motion: no-preference)";
 
@@ -10,7 +11,7 @@ const MOTION = "(prefers-reduced-motion: no-preference)";
 export function Obj({ src, alt = "", className = "", eager = false }: { src: string; alt?: string; className?: string; eager?: boolean }) {
   return (
     <div className={`relative aspect-square ${className}`}>
-      <Image src={src} alt={alt} fill sizes="(min-width: 768px) 45vw, 80vw" className="obj object-contain" loading={eager ? "eager" : "lazy"} />
+      <Image src={asset(src)} alt={alt} fill sizes="(min-width: 768px) 45vw, 80vw" className="obj object-contain" loading={eager ? "eager" : "lazy"} />
     </div>
   );
 }
