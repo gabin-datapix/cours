@@ -1,0 +1,6 @@
+:HL["/cours/_next/static/chunks/00i4kc_a-dyz1.css","style"]
+:HL["/cours/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cours/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cours/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"Acx3brMHl70U-tem-9_u1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
